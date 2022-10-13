@@ -1,0 +1,15 @@
+# Maintenance 
+## Refilling Ink Cylinders
+At 0- 1.00 minutes:
+https://www.youtube.com/embed/P1xGhdyRiG0
+
+## Refilling the Masters Roll
+At 1.00 minute:
+https://www.youtube.com/embed/P1xGhdyRiG0
+
+# TroubleShooting
+## Print is not straight.
+
+## Track marks on the print
+
+## Ink is patchy and uneven.
