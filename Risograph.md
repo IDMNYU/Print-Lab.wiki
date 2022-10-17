@@ -8,8 +8,10 @@ At 1.00 minute:
 https://www.youtube.com/embed/P1xGhdyRiG0
 
 # TroubleShooting
-## Print is not straight.
+## Paper keeps jamming
+
+## Print is not straight
 
 ## Track marks on the print
 
-## Ink is patchy and uneven.
+## Ink is patchy and uneven
