@@ -15,3 +15,8 @@ https://www.youtube.com/embed/P1xGhdyRiG0
 ## Track marks on the print
 
 ## Ink is patchy and uneven
+
+# Converting a drum
+
+* https://www.stencil.wiki/how-convert-z-type-color-drums
+* https://www.stencil.wiki/how-clean-mzezrz-drum-change-colors
