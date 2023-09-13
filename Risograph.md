@@ -9,6 +9,8 @@ https://www.youtube.com/embed/P1xGhdyRiG0
 
 # TroubleShooting
 ## Paper keeps jamming
+Follow instructions on screen.
+Open front panel of printer.
 
 ## Print is not straight
 
